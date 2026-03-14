@@ -1,0 +1,10 @@
+{
+  "$schema": "https://www.partykit.io/schema.json",
+  "name": "stone-game",
+  "main": "party/lobby.ts",
+  "parties": {
+    "lobby": "party/lobby.ts"
+  },
+  "compatibilityDate": "2026-03-14",
+  "port": 1999
+}
